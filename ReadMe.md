@@ -19,7 +19,7 @@ Wind & Waves is a simulator for practicing the basic skills of sailing a small b
 ### How to Use
 ------
 
-![Splash Page](https://github.com/phillllymon/WindWaves/assets/windWaves.png)
+![Front Page](https://github.com/phillllymon/WindWaves/assets/windWaves.png)
 
 To try out Wind & Waves, you can use the live link at the top of this page. If you want to host it yourself, download this repository and open index.html in a browser.
 
