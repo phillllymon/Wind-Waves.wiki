@@ -12,7 +12,7 @@
 ------
 
 ### [Live Link](https://phillllymon.github.io/Wind-Waves/)
-
+------
 To try out CheckMatey, you can use the live link at the top of this page. If you want to host it yourself, download this repository, start postgreSQL, and run
 ------
 ### How to Use
