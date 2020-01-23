@@ -16,9 +16,9 @@
 ------
 ### How to Use
 ------
-![Splash Page](https://github.com/phillllymon/WindWaves/blob/master/assets/images/windWaves.png)
-
 Is this an Ok size?
+
+![Splash Page](https://github.com/phillllymon/WindWaves/blob/master/assets/images/windWaves.png)
 
 To try out CheckMatey, you can use the live link at the top of this page. If you want to host it yourself, download this repository, start postgreSQL, and run
 
