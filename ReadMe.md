@@ -17,7 +17,7 @@ Wind & Waves is a sailing simulator for practicing the basic skills of sailing a
 ------
 ### How to Use
 ------
-![Splash Page](https://github.com/phillllymon/checkMatey/blob/master/app/assets/images/checkMateySpash.png)
+![Splash Page](https://github.com/phillllymon/WindWaves/blob/master/assets/images/windWaves.png)
 
 To try out CheckMatey, you can use the live link at the top of this page. If you want to host it yourself, download this repository, start postgreSQL, and run
 
