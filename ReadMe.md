@@ -13,8 +13,7 @@
 
 ### [Live Link](https://phillllymon.github.io/Wind-Waves/)
 
-Welcome to CheckMatey, an online chess community inspired by Chess.com.
-
+Wind & Waves is a sailing simulator for practicing the basic skills of sailing a dinghy and for exploring the physical forces that allow a sailboat to work.
 ------
 ### How to Use
 ------
