@@ -4,7 +4,7 @@
 
 ------
 
-### Tech Stack
+### Technologies
 
 * JavaScript
 * React
