@@ -27,10 +27,7 @@ To try out Wind & Waves, you can use the live link at the top of this page. If y
 ### Features
 ------
 
-Below are some code snippets:
-
-* 
-Wind indicator: 
+Below are some code snippets:Wind indicator: 
 The wind direction is always from the top of the screen, indicated by the arrow marked "True Wind." There is also a moving arrow of the same color that travels along with the boat, showing the direction of the apparent wind. The apparent wind is the direction and strength of the wind that the boat would feel, and is calculated by subtracting the boat's movement vector from the true wind vector. For example, in this picture, the true wind is from the top of the screen, and the boat is traveling left. The apparent wind vector is diagonal, pointing down and right, as shown here:
 ![App Wind](https://github.com/phillllymon/checkMatey/blob/master/app/assets/images/appWind.png)
 ------
