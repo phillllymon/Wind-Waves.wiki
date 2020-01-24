@@ -28,7 +28,7 @@ To try out Wind & Waves, you can use the live link at the top of this page. If y
 ------
 Boat Controls:
 
-The user controls the boat's rudder and the sail.
+Using the keys WASD, the user can control the boat's rudder and the sail. The rudder will be turned right by D and left by A, and the rudder's position is shown on the top-down boat control diagram. The sail is controlled by either loosening the main sheet with W, or tightening the main sheet with S.
 --explain how loosening the sheet may not put the sail out
 --pic of controls diagram
 
